@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#E31E24">
+    <title>kipper MK — Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" data-lang="mk">
+
+<div class="app-shell">
+    <header class="app-header">
+        <div class="header-brand">
+            <img src="img/kipper-logo.png" alt="kipper" class="logo-img">
+            <span class="logo-sub" data-i18n="logoSub">Македонија</span>
+        </div>
+        <div class="header-actions">
+            <button type="button" class="lang-toggle" id="langToggle" aria-label="Change language">
+                <span class="lang-option active" data-lang="mk">MK</span>
+                <span class="lang-divider">|</span>
+                <span class="lang-option" data-lang="sq">SQ</span>
+            </button>
+            <div class="points-pill">
+                <span class="coin">●</span>
+                <span id="pointsDisplay">3077</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main">
+
+        <section class="hero-greeting">
+            <div>
+                <p class="hero-eyebrow" data-i18n="greeting">Здраво</p>
+                <h1 class="hero-name">Altin M.</h1>
+            </div>
+            <div class="hero-store">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-4.5 7-11a7 7 0 10-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span>Kipper Bitola</span>
+            </div>
+        </section>
+
+        <section class="points-card">
+            <div class="points-card-inner">
+                <div class="points-left">
+                    <span class="label" data-i18n="yourPoints">Твоите поени</span>
+                    <div class="points-value">
+                        <span class="coin-lg">●</span>
+                        <span id="homePoints">3077</span>
+                    </div>
+                    <span class="points-equiv" data-i18n="pointsEquiv">≈ 30.77 MKD вредност</span>
+                </div>
+                <a href="rewards.html" class="btn-redeem" data-i18n="redeemPoints">Искористи поени</a>
+            </div>
+            <div class="points-progress">
+                <div class="progress-bar"><div class="progress-fill" style="width: 77%"></div></div>
+                <span class="progress-label" data-i18n="nextReward">Уште 23 поени до следна награда</span>
+            </div>
+        </section>
+
+        <section class="qr-section">
+            <div class="section-head">
+                <h2 data-i18n="yourCard">Твоја kipper картичка</h2>
+                <span class="badge-live" data-i18n="showAtTill">Покажи на каса</span>
+            </div>
+            <div class="qr-card" id="qrCard">
+                <div class="qr-card-top">
+                    <span class="member-id">ID: MK-KIPPER-284719</span>
+                    <span class="qr-status pulse" data-i18n="cardActive">Активна</span>
+                </div>
+                <div class="qr-wrap">
+                    <canvas id="qrCanvas" width="180" height="180" aria-label="kipper QR code"></canvas>
+                </div>
+                <p class="qr-hint" data-i18n="qrHint">Скенирај ја оваа картичка на каса пред плаќање за да собираш поени</p>
+                <div class="qr-timer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    <span data-i18n="qrRefresh">Кодот се освежува на 120 сек</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="scan-cta-section">
+            <a href="scan.html" class="scan-cta-btn">
+                <div class="scan-cta-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+                </div>
+                <div class="scan-cta-text">
+                    <strong data-i18n="scanNow">Скенирај на каса</strong>
+                    <span data-i18n="scanDesc">Отвори скенер за брзо плаќање и поени</span>
+                </div>
+                <svg class="scan-cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </a>
+        </section>
+
+        <section class="promo-section">
+            <div class="section-head">
+                <h2 data-i18n="promotions">Промоции</h2>
+                <a href="#" class="link-more" data-i18n="seeAll">Сите</a>
+            </div>
+            <div class="promo-scroll">
+                <article class="promo-card promo-yellow">
+                    <span class="promo-tag" data-i18n="promoNew">Ново</span>
+                    <h3 data-i18n="promo1Title">Добредојде во kipper MK</h3>
+                    <p data-i18n="promo1Desc">50 бонус поени при прво скенирање</p>
+                </article>
+                <article class="promo-card promo-blue">
+                    <span class="promo-tag" data-i18n="promoHot">Топ</span>
+                    <h3 data-i18n="promo2Title">1 MKD = 1 поен</h3>
+                    <p data-i18n="promo2Desc">Секој ден до 5 купувања</p>
+                </article>
+                <article class="promo-card promo-green">
+                    <span class="promo-tag" data-i18n="promoLocal">Локално</span>
+                    <h3 data-i18n="promo3Title">Македонски производи</h3>
+                    <p data-i18n="promo3Desc">Двојни поени за локални брендови</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="coupons-section">
+            <div class="section-head">
+                <h2 data-i18n="myCoupons">Мои купони</h2>
+                <a href="rewards.html" class="link-more" data-i18n="exchange">Размени</a>
+            </div>
+            <div class="coupon-list">
+                <div class="coupon-item active">
+                    <div class="coupon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
+                    </div>
+                    <div class="coupon-body">
+                        <strong class="coupon-title" data-title-mk="20% попуст на млечни производи" data-title-sq="20% zbritje në produkte qumështi">20% попуст на млечни производи</strong>
+                        <span class="coupon-meta">80 <span data-i18n="points">поени</span> · 2026-06-30</span>
+                    </div>
+                    <span class="coupon-badge" data-i18n="activated">Активиран</span>
+                </div>
+                <div class="coupon-item">
+                    <div class="coupon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
+                    </div>
+                    <div class="coupon-body">
+                        <strong class="coupon-title" data-title-mk="Бесплатен кафе Lavazza" data-title-sq="Kafe Lavazza falas">Бесплатен кафе Lavazza</strong>
+                        <span class="coupon-meta">120 <span data-i18n="points">поени</span> · 2026-07-15</span>
+                    </div>
+                    <button type="button" class="btn-activate" data-i18n="activate">Активирај</button>
+                </div>
+                <div class="coupon-item">
+                    <div class="coupon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
+                    </div>
+                    <div class="coupon-body">
+                        <strong class="coupon-title" data-title-mk="150 MKD попуст на следниот белешка" data-title-sq="150 MKD zbritje në faturën tjetër">150 MKD попуст на следниот белешка</strong>
+                        <span class="coupon-meta">150 <span data-i18n="points">поени</span> · 2026-07-01</span>
+                    </div>
+                    <button type="button" class="btn-activate" data-i18n="activate">Активирај</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="bills-section">
+            <div class="section-head">
+                <h2 data-i18n="recentBills">Последни сметки</h2>
+                <a href="#" class="link-more" data-i18n="seeAll">Сите</a>
+            </div>
+            <div class="bill-list">
+                <div class="bill-item">
+                    <div class="bill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+                    </div>
+                    <div class="bill-body">
+                        <strong>Kipper Bitola</strong>
+                        <span>2026-06-14</span>
+                    </div>
+                    <div class="bill-amount">
+                        <strong>1.847 MKD</strong>
+                        <span class="bill-points">+1847 ●</span>
+                    </div>
+                </div>
+                <div class="bill-item">
+                    <div class="bill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+                    </div>
+                    <div class="bill-body">
+                        <strong>Kipper Bitola</strong>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="bill-amount">
+                        <strong>890 MKD</strong>
+                        <span class="bill-points">+890 ●</span>
+                    </div>
+                </div>
+                <div class="bill-item">
+                    <div class="bill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+                    </div>
+                    <div class="bill-body">
+                        <strong>Kipper Bitola</strong>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="bill-amount">
+                        <strong>340 MKD</strong>
+                        <span class="bill-points">+340 ●</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-section">
+            <div class="payment-card">
+                <div class="payment-card-chip"></div>
+                <div class="payment-card-info">
+                    <span data-i18n="linkedCard">Поврзана картичка</span>
+                    <strong>•••• 4821</strong>
+                </div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </div>
+        </section>
+
+        <div class="demo-banner">
+            <span data-i18n="demoNote">● Demo прототип за kipper Македонија</span>
+        </div>
+
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-item active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg>
+            <span data-i18n="navHome">Почетна</span>
+        </a>
+        <a href="scan.html" class="nav-item nav-scan">
+            <div class="scan-fab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+            </div>
+            <span data-i18n="navScan">Скенирај</span>
+        </a>
+        <a href="account.html" class="nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            <span data-i18n="navAccount">Сметка</span>
+        </a>
+    </nav>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

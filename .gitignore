@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local / personal notes (not part of the app)
+EMAIL-*.txt
+INTERVIEW-*.txt
+Lidl-Plus-*.txt
