@@ -1,4 +1,4 @@
-/* kipper MK — Design prototype (HTML/CSS/JS only) */
+/* M House — Loyalty app prototype (HTML/CSS/JS only) */
 
 function showToast(msg, duration = 2800) {
   const toast = document.getElementById('toast');
@@ -27,7 +27,7 @@ function drawQR(canvas, text) {
   let hash = 0;
   for (let i = 0; i < text.length; i++) hash = ((hash << 5) - hash + text.charCodeAt(i)) | 0;
 
-  ctx.fillStyle = '#E31E24';
+  ctx.fillStyle = '#D4651A';
   for (let r = 0; r < cells; r++) {
     for (let c = 0; c < cells; c++) {
       const isFinder = (r < 7 && c < 7) || (r < 7 && c >= cells - 7) || (r >= cells - 7 && c < 7);
@@ -54,7 +54,7 @@ function finderCell(r, c) {
 function setLangUI(code) {
   window.i18n.setLang(code);
   document.body.dataset.lang = code;
-  localStorage.setItem('kipper-lang', code);
+  localStorage.setItem('mhouse-lang', code);
 
   document.querySelectorAll('.lang-option').forEach(o => {
     o.classList.toggle('active', o.dataset.lang === code);
@@ -71,7 +71,7 @@ function setLangUI(code) {
 }
 
 function initLanguage() {
-  const saved = localStorage.getItem('kipper-lang') || localStorage.getItem('lidl-lang');
+  const saved = localStorage.getItem('mhouse-lang') || localStorage.getItem('kipper-lang') || localStorage.getItem('lidl-lang');
   if (saved && (saved === 'mk' || saved === 'sq')) {
     window.i18n.setLang(saved);
     document.body.dataset.lang = saved;
@@ -144,7 +144,7 @@ function initScan() {
 
   btnPurchase?.addEventListener('click', () => {
     btnPurchase.disabled = true;
-    const earned = 340;
+    const earned = 180;
 
     steps[1]?.classList.add('done');
     steps[2]?.classList.add('active');
@@ -152,16 +152,16 @@ function initScan() {
     document.getElementById('scannerViewport')?.classList.add('hidden');
     result?.classList.remove('hidden');
     document.getElementById('earnedPoints').textContent = '+' + earned;
-    document.getElementById('purchaseDetail').textContent = '340 MKD · Kipper Bitola';
+    document.getElementById('purchaseDetail').textContent = '180 MKD · M House · Skopje City Mall';
     updatePointsDisplay(3077 + earned);
   });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  window.i18n.lang = document.body.dataset.lang || localStorage.getItem('kipper-lang') || localStorage.getItem('lidl-lang') || 'mk';
+  window.i18n.lang = document.body.dataset.lang || localStorage.getItem('mhouse-lang') || localStorage.getItem('kipper-lang') || 'mk';
   window.i18n.apply();
 
-  drawQR(document.getElementById('qrCanvas'), 'MK-KIPPER-284719-DEMO');
+  drawQR(document.getElementById('qrCanvas'), 'MK-MHOUSE-284719-DEMO');
 
   initLanguage();
   initCoupons();

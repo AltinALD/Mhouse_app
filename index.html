@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="theme-color" content="#E31E24">
-    <title>kipper MK — Demo</title>
+    <meta name="theme-color" content="#1a1a1a">
+    <title>M House — Demo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="home" data-lang="mk">
@@ -15,8 +15,8 @@
 <div class="app-shell">
     <header class="app-header">
         <div class="header-brand">
-            <img src="img/kipper-logo.png" alt="kipper" class="logo-img">
-            <span class="logo-sub" data-i18n="logoSub">Македонија</span>
+            <img src="img/mhouse-logo.svg" alt="M House" class="logo-img">
+            <span class="logo-sub" data-i18n="logoSub">Skopje City Mall</span>
         </div>
         <div class="header-actions">
             <button type="button" class="lang-toggle" id="langToggle" aria-label="Change language">
@@ -40,7 +40,7 @@
             </div>
             <div class="hero-store">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-4.5 7-11a7 7 0 10-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-                <span>Kipper Bitola</span>
+                <span>M House · Skopje City Mall</span>
             </div>
         </section>
 
@@ -64,16 +64,16 @@
 
         <section class="qr-section">
             <div class="section-head">
-                <h2 data-i18n="yourCard">Твоја kipper картичка</h2>
+                <h2 data-i18n="yourCard">Твоја M House картичка</h2>
                 <span class="badge-live" data-i18n="showAtTill">Покажи на каса</span>
             </div>
             <div class="qr-card" id="qrCard">
                 <div class="qr-card-top">
-                    <span class="member-id">ID: MK-KIPPER-284719</span>
+                    <span class="member-id">ID: MK-MHOUSE-284719</span>
                     <span class="qr-status pulse" data-i18n="cardActive">Активна</span>
                 </div>
                 <div class="qr-wrap">
-                    <canvas id="qrCanvas" width="180" height="180" aria-label="kipper QR code"></canvas>
+                    <canvas id="qrCanvas" width="180" height="180" aria-label="M House QR code"></canvas>
                 </div>
                 <p class="qr-hint" data-i18n="qrHint">Скенирај ја оваа картичка на каса пред плаќање за да собираш поени</p>
                 <div class="qr-timer">
@@ -102,20 +102,20 @@
                 <a href="#" class="link-more" data-i18n="seeAll">Сите</a>
             </div>
             <div class="promo-scroll">
-                <article class="promo-card promo-yellow">
-                    <span class="promo-tag" data-i18n="promoNew">Ново</span>
-                    <h3 data-i18n="promo1Title">Добредојде во kipper MK</h3>
-                    <p data-i18n="promo1Desc">50 бонус поени при прво скенирање</p>
+                <article class="promo-card promo-orange">
+                    <span class="promo-tag" data-i18n="promoNew">Early Bird</span>
+                    <h3 data-i18n="promo1Title">Early Bird Special</h3>
+                    <p data-i18n="promo1Desc">−20 MKD на секое кафе до 10:00</p>
                 </article>
-                <article class="promo-card promo-blue">
-                    <span class="promo-tag" data-i18n="promoHot">Топ</span>
-                    <h3 data-i18n="promo2Title">1 MKD = 1 поен</h3>
-                    <p data-i18n="promo2Desc">Секој ден до 5 купувања</p>
+                <article class="promo-card promo-brown">
+                    <span class="promo-tag" data-i18n="promoHot">Duo</span>
+                    <h3 data-i18n="promo2Title">Cortado + Cheesecake</h3>
+                    <p data-i18n="promo2Desc">Duo комбо — само 180 MKD</p>
                 </article>
-                <article class="promo-card promo-green">
-                    <span class="promo-tag" data-i18n="promoLocal">Локално</span>
-                    <h3 data-i18n="promo3Title">Македонски производи</h3>
-                    <p data-i18n="promo3Desc">Двојни поени за локални брендови</p>
+                <article class="promo-card promo-burgundy">
+                    <span class="promo-tag" data-i18n="promoLocal">Сокови</span>
+                    <h3 data-i18n="promo3Title">Свежи сокови</h3>
+                    <p data-i18n="promo3Desc">Двојни поени за свежи сокови</p>
                 </article>
             </div>
         </section>
@@ -131,8 +131,8 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
                     </div>
                     <div class="coupon-body">
-                        <strong class="coupon-title" data-title-mk="20% попуст на млечни производи" data-title-sq="20% zbritje në produkte qumështi">20% попуст на млечни производи</strong>
-                        <span class="coupon-meta">80 <span data-i18n="points">поени</span> · 2026-06-30</span>
+                        <strong class="coupon-title" data-title-mk="Early Bird — −20 MKD кафе" data-title-sq="Early Bird — −20 MKD kafe">Early Bird — −20 MKD кафе</strong>
+                        <span class="coupon-meta">60 <span data-i18n="points">поени</span> · 2026-08-31</span>
                     </div>
                     <span class="coupon-badge" data-i18n="activated">Активиран</span>
                 </div>
@@ -141,8 +141,8 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
                     </div>
                     <div class="coupon-body">
-                        <strong class="coupon-title" data-title-mk="Бесплатен кафе Lavazza" data-title-sq="Kafe Lavazza falas">Бесплатен кафе Lavazza</strong>
-                        <span class="coupon-meta">120 <span data-i18n="points">поени</span> · 2026-07-15</span>
+                        <strong class="coupon-title" data-title-mk="Бесплатен свеж сок" data-title-sq="Lëng i freskët falas">Бесплатен свеж сок</strong>
+                        <span class="coupon-meta">100 <span data-i18n="points">поени</span> · 2026-09-15</span>
                     </div>
                     <button type="button" class="btn-activate" data-i18n="activate">Активирај</button>
                 </div>
@@ -151,8 +151,8 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16M4 15h16M9 9v6M15 9v6"/></svg>
                     </div>
                     <div class="coupon-body">
-                        <strong class="coupon-title" data-title-mk="150 MKD попуст на следниот белешка" data-title-sq="150 MKD zbritje në faturën tjetër">150 MKD попуст на следниот белешка</strong>
-                        <span class="coupon-meta">150 <span data-i18n="points">поени</span> · 2026-07-01</span>
+                        <strong class="coupon-title" data-title-mk="Duo — Cortado + Cheesecake" data-title-sq="Duo — Cortado + Cheesecake">Duo — Cortado + Cheesecake</strong>
+                        <span class="coupon-meta">150 <span data-i18n="points">поени</span> · 2026-09-01</span>
                     </div>
                     <button type="button" class="btn-activate" data-i18n="activate">Активирај</button>
                 </div>
@@ -161,7 +161,7 @@
 
         <section class="bills-section">
             <div class="section-head">
-                <h2 data-i18n="recentBills">Последни сметки</h2>
+                <h2 data-i18n="recentBills">Последни нарачки</h2>
                 <a href="#" class="link-more" data-i18n="seeAll">Сите</a>
             </div>
             <div class="bill-list">
@@ -170,12 +170,12 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
                     </div>
                     <div class="bill-body">
-                        <strong>Kipper Bitola</strong>
-                        <span>2026-06-14</span>
+                        <strong>Cortado + Cheesecake</strong>
+                        <span>2026-08-27 · M House</span>
                     </div>
                     <div class="bill-amount">
-                        <strong>1.847 MKD</strong>
-                        <span class="bill-points">+1847 ●</span>
+                        <strong>180 MKD</strong>
+                        <span class="bill-points">+180 ●</span>
                     </div>
                 </div>
                 <div class="bill-item">
@@ -183,12 +183,12 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
                     </div>
                     <div class="bill-body">
-                        <strong>Kipper Bitola</strong>
-                        <span>2026-06-10</span>
+                        <strong>Свеж сок</strong>
+                        <span>2026-08-24 · M House</span>
                     </div>
                     <div class="bill-amount">
-                        <strong>890 MKD</strong>
-                        <span class="bill-points">+890 ●</span>
+                        <strong>250 MKD</strong>
+                        <span class="bill-points">+500 ●</span>
                     </div>
                 </div>
                 <div class="bill-item">
@@ -196,12 +196,12 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
                     </div>
                     <div class="bill-body">
-                        <strong>Kipper Bitola</strong>
-                        <span>2026-06-03</span>
+                        <strong>Latte</strong>
+                        <span>2026-08-20 · M House</span>
                     </div>
                     <div class="bill-amount">
-                        <strong>340 MKD</strong>
-                        <span class="bill-points">+340 ●</span>
+                        <strong>150 MKD</strong>
+                        <span class="bill-points">+150 ●</span>
                     </div>
                 </div>
             </div>
@@ -219,7 +219,7 @@
         </section>
 
         <div class="demo-banner">
-            <span data-i18n="demoNote">● Demo прототип за kipper Македонија</span>
+            <span data-i18n="demoNote">● Demo прототип за M House</span>
         </div>
 
     </main>
